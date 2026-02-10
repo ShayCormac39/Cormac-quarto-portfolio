@@ -95,6 +95,27 @@ plt.grid(True, alpha=0.3)
 plt.show()
 ```
 
+## Random Data Scatter Plot
+
+A scatter plot of random points with a trend:
+
+```{python}
+# Random scatter data
+np.random.seed(123)
+n = 100
+x = np.random.uniform(0, 10, n)
+y = 0.5 * x ** 1.5 + np.random.randn(n) * 2
+
+plt.figure(figsize=(7, 4.75))
+plt.scatter(x, y, c=np.random.rand(n), cmap='viridis', alpha=0.8, s=60, edgecolors='black', linewidths=0.5)
+plt.colorbar(label='Random value')
+plt.xlabel('X')
+plt.ylabel('Y')
+plt.title('Scatter Plot: Random Data Points')
+plt.grid(True, alpha=0.3)
+plt.show()
+```
+
 ## Conclusion
 
 This demonstrates how Quarto can seamlessly integrate Python code and visualizations into professional documents that can be hosted publicly on GitHub Pages!
